@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scolltroyan.github.io/sitemap.xml
